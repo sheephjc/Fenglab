@@ -38,3 +38,5 @@ npm.cmd run build
 网页使用的优化图片放在 `public/images` 中；被替换的高清原图统一保存在工作区根目录的 `original-images` 中。该目录已排除出 Git、Vite 构建和 Vercel 部署，请在本地或其他存储位置单独备份。
 
 不要手动改 `dist` 里的内容，`dist` 是 `npm.cmd run build` 生成的构建产物，重新构建或部署时会被覆盖。
+
+完成页面检查后，及时删除无用的浏览器日志、页面快照、检查截图和临时生成文件，不要提交到 Git。这些中间文件目录（`.playwright-cli`、`output/playwright`、`output/imagegen`）已加入忽略规则；网站正式图片和 `original-images` 中的原图应保留。

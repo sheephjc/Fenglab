@@ -1012,6 +1012,12 @@ button {
   background: var(--soft);
 }
 
+.news-article-body img[src="/images/news/ucas-nanoscience-forum-2026/forum-group-photo.jpg"] {
+  aspect-ratio: 1.1;
+  object-fit: cover;
+  object-position: center 85%;
+}
+
 .news-article-body img.news-article-image-contained {
   width: auto;
   max-width: 100%;

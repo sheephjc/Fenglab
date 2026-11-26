@@ -4,3 +4,6 @@ dist/
 vite.config.js
 vite.config.d.ts
 original-images/
+.playwright-cli/
+output/playwright/
+output/imagegen/
